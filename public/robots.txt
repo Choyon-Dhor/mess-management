@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /meals/
+Disallow: /expenses/
+Disallow: /settings/
+Disallow: /report/
+
+Sitemap: https://messmate-production.vercel.app/sitemap.xml
